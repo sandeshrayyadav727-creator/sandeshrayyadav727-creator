@@ -17,7 +17,7 @@
 <table align="center">
   <tr>
     <td>
-      <img height="170" src="https://github-readme-stats.vercel.app/api?username=sandeshrayyadav727-creator&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub stats" />
+      <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sandeshrayyadav727-creator&theme=radical" alt="GitHub stats" />
     </td>
     <td>
       <img height="170" src="https://streak-stats.demolab.com?user=sandeshrayyadav727-creator&theme=radical&hide_border=true" alt="GitHub streak" />
@@ -26,7 +26,8 @@
 </table>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sandeshrayyadav727-creator&layout=compact&theme=radical&hide_border=true" alt="Top languages" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sandeshrayyadav727-creator&theme=radical" alt="Top languages" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sandeshrayyadav727-creator&theme=radical" alt="Most commit language" />
 </p>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
@@ -47,7 +48,7 @@
 
 <p align="center">
   <a href="https://github.com/sandeshrayyadav727-creator/sajha-health">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sandeshrayyadav727-creator&repo=sajha-health&theme=radical&hide_border=true" alt="Sajha Health" />
+    <img src="https://img.shields.io/badge/Sajha%20Health-Secure%20EHR-D7263D?style=for-the-badge&logo=github&logoColor=white" alt="Sajha Health" />
   </a>
 </p>
 
