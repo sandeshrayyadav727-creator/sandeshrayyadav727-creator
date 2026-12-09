@@ -44,6 +44,7 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
+<!-- Featured project hidden while sajha-health is private. Remove these comment markers to show it again.
 <h3 align="center">🚀 Featured Project</h3>
 
 <p align="center">
@@ -58,6 +59,7 @@
 </p>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+-->
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=sandeshrayyadav727-creator&color=d7263d&style=flat-square&label=Profile+views" alt="Profile views" />
